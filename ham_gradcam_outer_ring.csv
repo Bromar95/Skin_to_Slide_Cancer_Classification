@@ -1,0 +1,4 @@
+group,images,median_outer_ring_share,pct_mostly_outer
+"melanoma, called melanoma",104,0.283,0.0
+"melanoma, missed (called mole)",26,0.129,0.0
+"mole, called melanoma",99,0.228,0.0

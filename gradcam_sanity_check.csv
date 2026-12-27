@@ -1,0 +1,4 @@
+check,images,median_rank_correlation,q1,q3
+"PCam, last layer",200,-0.07,-0.358,0.227
+"PCam, earlier layer",200,0.031,-0.16,0.183
+"HAM10000, last layer",150,-0.265,-0.389,-0.06

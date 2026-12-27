@@ -1,0 +1,5 @@
+group,photos,accuracy,balanced_acc,melanoma_photos,mel_recall
+all leaky test photos,1503,0.854,0.81,167,0.772
+lesion seen in training,543,0.816,0.857,106,0.84
+lesion not seen in training,960,0.876,0.761,61,0.656
+"honest model, lesion-level test",1502,0.758,0.733,167,0.623

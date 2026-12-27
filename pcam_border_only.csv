@@ -1,0 +1,4 @@
+,patches,pct_called_cancer,median_p_cancer
+cancer (tumor in center),16377,68.352,0.892
+"no cancer, no tumor",16294,1.749,0.004
+"no cancer, tumor only in border",97,47.423,0.427

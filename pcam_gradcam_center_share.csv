@@ -1,0 +1,5 @@
+group,patches,"center share, last layer (3 x 3)","% above even spread, last layer (3 x 3)","center share, earlier layer (6 x 6)","% above even spread, earlier layer (6 x 6)"
+"cancer, called cancer",500,0.084,29.0,0.105,46.8
+"no tumor, called no cancer",500,0.043,5.4,0.083,36.8
+"border only, called cancer",46,0.063,15.217,0.083,26.087
+"border only, called no cancer",51,0.035,13.725,0.053,25.49
