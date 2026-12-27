@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# Mac and VS Code
+.DS_Store
+.vscode/
+
+# Raw datasets (download links in README)
+data/
+
+# Reference papers
+reference/
+
+# Large derived files, rebuilt by the notebook
+output/ham_256_uint8.npy
+
+# Trained model weights
+output/models/*.pt
+
+# Gradio
+.gradio/
+flagged/
